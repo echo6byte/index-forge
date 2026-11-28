@@ -1,2 +1,5 @@
 # index-forge
-Lightweight PowerShell utilities and helpers (index-forge)
+
+Lightweight `PowerShell` utilities maintained by @echo6byte.
+
+- Focus: Enjoying type systems, property-based testing, and deterministic builds.
